@@ -1,4 +1,4 @@
-# Salary Dashboard
+# Data Skills And Jobs Analysis Part I Dashboard
 
 This data jobs salary dashboard was created to help job seekers investigate salaries for their desired roles, analyze regional distribution, and ensure they are being adequately compensated.
 
